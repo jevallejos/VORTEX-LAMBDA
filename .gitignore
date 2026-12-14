@@ -1,0 +1,15 @@
+﻿# VORTEX-LAMBDA — Ignore raw data, secrets, build artifacts
+data_local/
+target/
+.env
+.env.*
+*.jsonl
+*.ndjson
+*.ndjson.gz
+*.parquet
+*.csv
+*.tar.gz
+*.zip
+__pycache__/
+*.pyc
+.pytest_cache/
